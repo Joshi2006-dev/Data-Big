@@ -1,0 +1,7 @@
+# Copia este archivo a policy.yml y cambia la clave (mínimo 8 caracteres)
+on_http_request:
+  - actions:
+      - type: basic-auth
+        config:
+          credentials:
+            - "demo:cambia-esta-clave"
